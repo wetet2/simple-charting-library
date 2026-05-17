@@ -1,5 +1,8 @@
-<!-- BEGIN:nextjs-agent-rules -->
-# This is NOT the Next.js you know
+# 언어
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
-<!-- END:nextjs-agent-rules -->
+모든 대화는 한글 기반으로 이루어지고 결과도 한글로 표시된다.
+
+# 파일 구분
+
+typescript 선언은 types.ts 파일을 만들어 넣는다
+상수는 constants.ts 파일에 모은다.
